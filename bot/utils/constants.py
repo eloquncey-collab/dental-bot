@@ -1,0 +1,21 @@
+ROLE_PATIENT = "patient"
+ROLE_DOCTOR = "doctor"
+ROLE_ADMIN = "admin"
+ROLE_SUPER_ADMIN = "super_admin"
+
+STATUS_PENDING = "pending_patient_confirmation"
+STATUS_CONFIRMED = "confirmed"
+STATUS_REJECTED = "rejected"
+STATUS_CANCELLED = "cancelled"
+STATUS_RESCHEDULED = "rescheduled"
+STATUS_COMPLETED = "completed"
+STATUS_NO_SHOW = "no_show"
+STATUS_EXPIRED = "expired"
+ACTIVE_STATUSES = (STATUS_PENDING, STATUS_CONFIRMED)
+
+NOTIFICATION_24H = "reminder_24h"
+NOTIFICATION_2H = "reminder_2h"
+NOTIFICATION_RETURN = "return_6_months"
+
+DEFAULT_SLOT_LOCK_MINUTES = 5
+DEFAULT_CANCEL_DEADLINE_HOURS = 2

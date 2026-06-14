@@ -1,0 +1,23 @@
+[project.scripts]
+dentalbot = "bot.main:main"
+dentalbot-seed = "bot.cli:main"
+
+[tool.ruff]
+line-length = 160
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+ignore = ["E501", "UP017"]
+
+[tool.coverage.run]
+omit = [
+    "tests/*",
+    "bot/main.py",          # requires real Telegram Bot API
+    "bot/storage/sqlite_storage.py",  # FSM backend, needs full integration test
+    "bot/cli.py",           # CLI bootstrap, tested manually
+]
+
+[tool.coverage.report]
+show_missing = true
+fail_under = 85
